@@ -13,9 +13,9 @@
   /* ===== BRAND TOKENS — the small surface a team overrides to rebrand the whole
      system: accent colour, fonts and corner radius. Override these on :root (and
      their dark counterparts in the dark scopes below); everything else derives. ===== */
-  --brand-primary: #0047FF;                        /* main accent (electric blue) */
-  --brand-primary-strong: #003AD6;                 /* pressed / hover-darker accent */
-  --brand-primary-soft: rgba(0, 71, 255, 0.4);     /* disabled accent */
+  --brand-primary: #EB6C38;                        /* main accent */
+  --brand-primary-strong: #DF5F27;                 /* pressed / hover-darker accent */
+  --brand-primary-soft: rgba(235, 108, 56, 0.4);   /* disabled accent */
   --brand-neutral: #1E1F24;                        /* neutral ink — text and greys derive from it */
   --brand-neutral-paper: #FFFFFF;                  /* base surface / paper */
   --brand-font-heading: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
@@ -217,8 +217,8 @@
 @media (prefers-color-scheme: dark) {
   :root {
       /* primitives (dark) */
-      --brand-primary-strong: #003DE0;
-      --brand-primary-soft: rgba(26, 92, 255, 0.4);
+      --brand-primary-strong: #DD602A;
+      --brand-primary-soft: rgba(245, 118, 66, 0.4);
       --color-primitives-primary-900: var(--brand-primary-strong);
       --color-primitives-primary-600: var(--brand-primary);
       --color-primitives-primary-300: var(--brand-primary-soft);
@@ -251,8 +251,8 @@
 
 :root[data-theme="dark"] {
     /* primitives (dark) */
-    --brand-primary-strong: #003DE0;
-    --brand-primary-soft: rgba(26, 92, 255, 0.4);
+    --brand-primary-strong: #DD602A;
+    --brand-primary-soft: rgba(245, 118, 66, 0.4);
     --color-primitives-primary-900: var(--brand-primary-strong);
     --color-primitives-primary-600: var(--brand-primary);
     --color-primitives-primary-300: var(--brand-primary-soft);
@@ -312,8 +312,8 @@
 /* Local dark scope: full alias set so var() re-resolves against dark primitives.
    Lives here (not docs.css) so it also applies inside the section preview iframes. */
 .theme-dark {
-  --brand-primary-strong: #003DE0;
-  --brand-primary-soft: rgba(26, 92, 255, 0.4);
+  --brand-primary-strong: #DD602A;
+  --brand-primary-soft: rgba(245, 118, 66, 0.4);
   --color-primitives-primary-900: var(--brand-primary-strong);
   --color-primitives-primary-600: var(--brand-primary);
   --color-primitives-primary-300: var(--brand-primary-soft);
